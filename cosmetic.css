@@ -1,0 +1,11 @@
+/* Conservative cosmetic rules; do not hide generic dialogs or page overlays. */
+ins.adsbygoogle,
+iframe[src*="//googleads.g.doubleclick.net/"],
+iframe[src*="//tpc.googlesyndication.com/"],
+iframe[src*="//ads.pubmatic.com/"],
+iframe[src*="//ad.doubleclick.net/"],
+iframe[src*="//adservice.google.com/"],
+[data-ad-client][data-ad-slot],
+[data-google-query-id] > div[id^="google_ads_iframe_"] {
+  display: none !important;
+}
