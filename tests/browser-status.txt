@@ -1,0 +1,4 @@
+Chromium 144.0.7559.96 (Linux) integration attempt: NOT COMPLETED.
+Playwright launch succeeded, but no extension service worker appeared within 10 s.
+Independent diagnostic: opening chrome://extensions returned net::ERR_BLOCKED_BY_ADMINISTRATOR.
+Therefore browser-level behavior was not verified. See README for local execution.

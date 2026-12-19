@@ -1,0 +1,124 @@
+TAP version 13
+# Subtest: blocks unsolicited popups
+ok 1 - blocks unsolicited popups
+  ---
+  duration_ms: 2.014709
+  type: 'test'
+  ...
+# Subtest: blocks foreign popup even with user activation on generic click
+ok 2 - blocks foreign popup even with user activation on generic click
+  ---
+  duration_ms: 1.358883
+  type: 'test'
+  ...
+# Subtest: blocks blank, javascript, data and blob popup URLs
+ok 3 - blocks blank, javascript, data and blob popup URLs
+  ---
+  duration_ms: 0.586642
+  type: 'test'
+  ...
+# Subtest: blocks known ad host and subdomain
+ok 4 - blocks known ad host and subdomain
+  ---
+  duration_ms: 0.716027
+  type: 'test'
+  ...
+# Subtest: does not falsely match lookalike domains
+ok 5 - does not falsely match lookalike domains
+  ---
+  duration_ms: 0.696938
+  type: 'test'
+  ...
+# Subtest: allows explicit matching external link
+ok 6 - allows explicit matching external link
+  ---
+  duration_ms: 0.743778
+  type: 'test'
+  ...
+# Subtest: does not allow different target than clicked link
+ok 7 - does not allow different target than clicked link
+  ---
+  duration_ms: 0.652411
+  type: 'test'
+  ...
+# Subtest: expired external link intent rejected
+ok 8 - expired external link intent rejected
+  ---
+  duration_ms: 0.640333
+  type: 'test'
+  ...
+# Subtest: same-origin activated popup allowed
+ok 9 - same-origin activated popup allowed
+  ---
+  duration_ms: 0.712291
+  type: 'test'
+  ...
+# Subtest: same-origin unsolicited popup denied
+ok 10 - same-origin unsolicited popup denied
+  ---
+  duration_ms: 1.5301
+  type: 'test'
+  ...
+# Subtest: synthetic click cannot grant external intent
+ok 11 - synthetic click cannot grant external intent
+  ---
+  duration_ms: 0.601715
+  type: 'test'
+  ...
+# Subtest: strict mode cancels external links, leaves local links
+ok 12 - strict mode cancels external links, leaves local links
+  ---
+  duration_ms: 0.587764
+  type: 'test'
+  ...
+# Subtest: strict mode cancels eligible cross-origin navigation without cancelling history traversal
+ok 13 - strict mode cancels eligible cross-origin navigation without cancelling history traversal
+  ---
+  duration_ms: 0.570097
+  type: 'test'
+  ...
+# Subtest: default settings install active filters
+ok 14 - default settings install active filters
+  ---
+  duration_ms: 1.795129
+  type: 'test'
+  ...
+# Subtest: custom blocked domains, strict navigation and pause produce prioritized rules
+ok 15 - custom blocked domains, strict navigation and pause produce prioritized rules
+  ---
+  duration_ms: 1.071411
+  type: 'test'
+  ...
+# Subtest: master off removes all active rules and scripts; on restores
+ok 16 - master off removes all active rules and scripts; on restores
+  ---
+  duration_ms: 0.991901
+  type: 'test'
+  ...
+# Subtest: normalizes domains and rejects invalid input
+ok 17 - normalizes domains and rejects invalid input
+  ---
+  duration_ms: 0.898561
+  type: 'test'
+  ...
+# Subtest: manifest, paths, rules and generated domain set consistent
+ok 18 - manifest, paths, rules and generated domain set consistent
+  ---
+  duration_ms: 0.74489
+  type: 'test'
+  ...
+# Subtest: synthetic cross-site new-tab link is cancelled
+ok 19 - synthetic cross-site new-tab link is cancelled
+  ---
+  duration_ms: 0.630578
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 90.13323
