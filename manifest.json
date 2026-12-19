@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "RedirectGuard Pro",
+  "version": "1.0.0",
+  "description": "Blocks advertising requests, unwanted scripted pop-ups and optional cross-site redirects. Local settings only.",
+  "minimum_chrome_version": "120",
+  "permissions": ["declarativeNetRequest", "declarativeNetRequestFeedback", "storage", "scripting", "activeTab"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_title": "RedirectGuard Pro", "default_popup": "popup.html", "default_icon": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"}},
+  "icons": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"},
+  "options_page": "options.html",
+  "declarative_net_request": {"rule_resources": [{"id":"starter","enabled":true,"path":"rules/starter.json"}]}
+}
